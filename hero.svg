@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320" role="img" aria-labelledby="hero-title">
+  <title id="hero-title">Keranjang belanja, label harga, dan kaca pembesar</title>
+  <rect width="420" height="320" rx="28" fill="#e7f1ef"/>
+  <circle cx="318" cy="78" r="46" fill="#f4f1ea"/>
+  <circle cx="86" cy="248" r="34" fill="#f7efe4"/>
+  <g fill="none" stroke="#0f6a67" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M78 128h196l-18 108H104z"/>
+    <path d="M118 128c8-42 28-64 58-64s50 22 58 64"/>
+    <path d="M126 168h132M118 204h148"/>
+    <path d="M168 128v108M214 128v108"/>
+  </g>
+  <g transform="translate(248 168) rotate(-18)">
+    <path d="M8 18h78l28 28-28 28H8z" fill="#fffdf8" stroke="#0f6a67" stroke-width="7" stroke-linejoin="round"/>
+    <circle cx="28" cy="46" r="7" fill="#0f6a67"/>
+    <path d="M46 38h42M46 54h30" stroke="#c4b8a4" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(268 58)">
+    <circle cx="42" cy="42" r="34" fill="#fffdf8" stroke="#1a1f1e" stroke-width="8"/>
+    <path d="M66 68l28 28" stroke="#1a1f1e" stroke-width="10" stroke-linecap="round"/>
+    <path d="M28 42h28" stroke="#1f7a45" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
