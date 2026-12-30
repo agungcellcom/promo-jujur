@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Promo Jujur">
+  <rect width="32" height="32" rx="8" fill="#0f6a67"/>
+  <path d="M8 13h12l-1.2 9H10.2z" fill="none" stroke="#fffdf8" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M11 13c.6-3 2-4.4 4-4.4S18.4 10 19 13" fill="none" stroke="#fffdf8" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="21.5" cy="20.5" r="4.2" fill="none" stroke="#f4f1ea" stroke-width="1.8"/>
+  <path d="M24.4 23.6l3 3" stroke="#f4f1ea" stroke-width="1.8" stroke-linecap="round"/>
+</svg>
